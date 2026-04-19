@@ -3,3 +3,5 @@
 ## Stack: JavaFX, PostgreSQL, Maven
 
 ### Status: Completed
+
+### Status: Project Uploaded
