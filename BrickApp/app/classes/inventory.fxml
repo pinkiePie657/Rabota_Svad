@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<VBox spacing="20" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ru.factory.controller.InventoryController" styleClass="content-area">
+    <padding><Insets top="25" right="25" bottom="25" left="25"/></padding>
+    <HBox alignment="CENTER_LEFT" spacing="15">
+        <Label text="Склад готовой продукции" style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #2C3E50;"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="+ Поступление" onAction="#onIncomingClick" style="-fx-background-color: #27AE60; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 15;"/>
+        <Button text="Отгрузка" onAction="#onOutgoingClick" style="-fx-background-color: #2980B9; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 15;"/>
+    </HBox>
+    <TableView fx:id="inventoryTable" VBox.vgrow="ALWAYS" style="-fx-background-radius: 5;">
+        <columns>
+            <TableColumn fx:id="nameColumn" text="Наименование" prefWidth="250"/>
+            <TableColumn fx:id="quantityColumn" text="Количество (шт)" prefWidth="150"/>
+            <TableColumn fx:id="statusColumn" text="Статус" prefWidth="150"/>
+        </columns>
+        <columnResizePolicy><TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/></columnResizePolicy>
+    </TableView>
+</VBox>
